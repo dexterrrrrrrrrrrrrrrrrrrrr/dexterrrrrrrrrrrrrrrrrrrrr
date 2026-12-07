@@ -287,7 +287,7 @@ graph relationships & local LLM-powered question answering
 
 <table>
 <tr>
-<td align="center" width="600">
+<td align="center" width="50%">
 
 <h3>🧭 Disha 360 — Placement Training Platform</h3>
 
@@ -306,6 +306,38 @@ career goals.
   <img
     src="https://img.shields.io/badge/Live-Demo-00F7FF?style=for-the-badge&logo=vercel&logoColor=black"
     alt="Disha 360 Live Demo"
+  />
+</a>
+
+</td>
+</tr>
+</table>
+
+</div>
+
+ 
+<!-- ================= PROJECT 8: RESQ GRID ================= -->
+
+<div align="center">
+
+<table>
+<tr>
+<td align="center" width="50%">
+
+<h3>🚑 RESQ GRID — Intelligent Emergency Response & Coordination System</h3>
+
+<p>
+An intelligent emergency healthcare coordination platform connecting citizens, ambulances, hospitals, and emergency command centers. Features smart ambulance dispatch, capability-based hospital matching, real-time GPS tracking, patient vital monitoring, dynamic route optimization, and emergency coordination to improve response efficiency.
+</p>
+
+<p>
+<code>React • TypeScript • Node.js • AI/ML • FastAPI • Real-Time Systems • Maps & Geospatial Technology</code>
+</p>
+
+<a href="https://resq-grid-anurag.vercel.app/">
+  <img
+    src="https://img.shields.io/badge/Live-Demo-00F7FF?style=for-the-badge&logo=vercel&logoColor=black"
+    alt="RESQ GRID Live Demo"
   />
 </a>
 
