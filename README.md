@@ -463,6 +463,19 @@ An intelligent emergency healthcare coordination platform connecting citizens, a
   />
 </p>
 
+ <h3>🏆 HackBites 4.0 | Top 5 Finalist</h3>
+
+<p>
+  <img
+    src="https://img.shields.io/badge/HACKBITES%204.0-TOP%205%20FINALIST-00F7FF?style=for-the-badge&labelColor=000000"
+    alt="HackBites 4.0 Top 5 Finalist"
+  />
+</p>
+
+<p>
+  🇮🇳 National-Level Hackathon | Global Academy of Technology
+</p>
+
 <br>
 
 <p>🌟 <b>Google Student Ambassador 2026</b></p>
