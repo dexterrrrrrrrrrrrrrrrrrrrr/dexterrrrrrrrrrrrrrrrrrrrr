@@ -12,7 +12,7 @@
 <p align="center">
   <a href="https://anuragpaul.is-a.dev/">
     <img
-      src="https://img.shields.io/badge/Visit_My_Portfolio-00F7FF?style=for-the-badge&logo=googlechrome&logoColor=black"
+      src="https://img.shields.io/badge/Visit_My_Portfolio-8A2BE2?style=for-the-badge&logo=googlechrome&logoColor=white"
       alt="Visit Anurag Paul's Portfolio"
     />
   </a>
