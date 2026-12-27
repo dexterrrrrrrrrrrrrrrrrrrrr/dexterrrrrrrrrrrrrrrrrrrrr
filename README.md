@@ -9,6 +9,14 @@
   🚀 Full Stack Developer | 🤖 AI Engineer | 💡 Builder
 </h3>
 
+<p align="center">
+  <a href="https://anuragpaul.is-a.dev/">
+    <img
+      src="https://img.shields.io/badge/Visit_My_Portfolio-00F7FF?style=for-the-badge&logo=googlechrome&logoColor=black"
+      alt="Visit Anurag Paul's Portfolio"
+    />
+  </a>
+</p>
 <!-- ================= PROFILE VIEWS ================= -->
 
 <p align="center">
